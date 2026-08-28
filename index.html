@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<section class="hero">
+  <h1>そだちの引き出し</h1>
+  <p class="hero-lede">発達が気になる子との毎日を、少し楽にする道具えらび。実際に試してよかったものを、少しずつ紹介していきます。</p>
+</section>
+
+<section class="post-list">
+  {% for post in site.posts %}
+  <a class="post-card" href="{{ post.url | relative_url }}">
+    {% if post.category %}<span class="category-pill">{{ post.category }}</span>{% endif %}
+    <h2>{{ post.title }}</h2>
+    <p>{{ post.lede | default: post.excerpt | strip_html | truncate: 80 }}</p>
+    <time>{{ post.date | date: "%Y.%m.%d" }}</time>
+  </a>
+  {% endfor %}
+</section>

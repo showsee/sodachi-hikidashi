@@ -1,0 +1,17 @@
+title: "そだちの引き出し"
+description: "発達が気になる子との毎日を、少し楽にする道具えらび"
+lang: ja
+url: "https://showsee.github.io"
+baseurl: "/sodachi-hikidashi"
+markdown: kramdown
+permalink: /articles/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

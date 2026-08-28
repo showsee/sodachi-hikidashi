@@ -1,0 +1,8 @@
+<div class="pick-card">
+  {% if include.rank %}<div class="pick-rank">{{ include.rank }}</div>{% endif %}
+  <div class="pick-name">{{ include.name }}</div>
+  <p class="pick-desc">{{ include.desc }}</p>
+  {% if include.price %}<div class="pick-price">目安価格：{{ include.price }}</div>{% endif %}
+  <a class="pick-btn" href="{{ include.url | default: '#' }}">詳しく見る →</a>
+  {% if include.note %}<div class="pick-link-note">{{ include.note }}</div>{% endif %}
+</div>
